@@ -1,0 +1,23 @@
+
+.demo-notice {
+  width: 100%;
+  padding: 10px 14px;
+  background: #fff6e8;
+  border: 1px solid #efd9b2;
+  border-radius: 7px;
+  color: #3d3930;
+  font-size: 11px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.demo-notice span {
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .demo-notice {
+    padding: 10px;
+    font-size: 10px;
+  }
+}

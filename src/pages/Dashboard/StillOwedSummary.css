@@ -1,0 +1,57 @@
+
+.owed-section {
+  width: 100%;
+  margin-top: 18px;
+}
+
+.owed-section h3 {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.owed-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.owed-card {
+  min-height: 105px;
+  padding: 14px;
+  background: #ffffff;
+  border: 1px solid #dce4e5;
+  border-left: 3px solid #42639c;
+  border-radius: 9px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.owed-card span {
+  font-size: 11px;
+  color: #718084;
+  line-height: 1.5;
+}
+
+.owed-card h2 {
+  font-size: 21px;
+  color: #17272d;
+}
+
+.owed-card p {
+  font-size: 10px;
+  color: #849195;
+}
+
+@media (max-width: 750px) {
+  .owed-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .owed-grid {
+    grid-template-columns: 1fr;
+  }
+}

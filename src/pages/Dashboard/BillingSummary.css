@@ -1,0 +1,65 @@
+
+.billing-summary {
+  width: 100%;
+  margin-top: 22px;
+}
+
+.billing-summary h3 {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.billing-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.billing-card {
+  background: #ffffff;
+  border: 1px solid #dfe6e7;
+  border-left: 3px solid #a64236;
+  border-radius: 9px;
+  padding: 14px;
+  min-height: 112px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.billing-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  color: #69777b;
+  font-size: 11px;
+}
+
+.billing-card-header svg {
+  color: #819397;
+}
+
+.billing-card h2 {
+  font-size: 23px;
+  font-weight: 700;
+  color: #a64236;
+}
+
+.billing-card p {
+  font-size: 10px;
+  color: #849195;
+}
+
+@media (max-width: 900px) {
+  .billing-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .billing-cards {
+    grid-template-columns: 1fr;
+  }
+}

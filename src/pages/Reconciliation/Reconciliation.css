@@ -1,0 +1,447 @@
+
+.reconciliation-page {
+  width: 100%;
+  padding: 16px 0 28px;
+  color: #202c31;
+}
+
+/* Remittance List */
+
+.reconciliation-heading {
+  margin-bottom: 22px;
+}
+
+.reconciliation-heading h1,
+.remittance-heading h1 {
+  color: #182b32;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.reconciliation-heading p,
+.remittance-heading p {
+  margin-top: 9px;
+  color: #718087;
+  font-size: 13px;
+}
+
+.remittance-list-panel {
+  padding: 16px;
+  border: 1px solid #dce4e6;
+  border-radius: 11px;
+  background: #fff;
+}
+
+.remittance-list-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 16px;
+  color: #718087;
+  font-size: 13px;
+}
+
+.remittance-search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 320px;
+  padding: 10px 12px;
+  border: 1px solid #dce4e6;
+  border-radius: 7px;
+  color: #819198;
+}
+
+.remittance-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 13px;
+}
+
+.remittance-list-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.remittance-list-table th,
+.remittance-list-table td {
+  padding: 13px 10px;
+  border-bottom: 1px solid #e5ebed;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.remittance-list-table th {
+  background: #f7f9f9;
+  color: #68777e;
+}
+
+.remittance-list-table td {
+  color: #35464c;
+}
+
+.remittance-open-btn,
+.reverse-allocation-btn {
+  padding: 8px 13px;
+  border: 1px solid #9ab7bc;
+  border-radius: 6px;
+  background: #fff;
+  color: #397582;
+  font-size: 12px;
+}
+
+.remittance-open-btn:hover,
+.reverse-allocation-btn:hover {
+  background: #f0f7f7;
+}
+
+.remittance-status {
+  display: inline-block;
+  padding: 4px 8px;
+  border: 1px solid #9eafc0;
+  border-radius: 15px;
+  background: #f7f9fc;
+  color: #536a80;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* Remittance Detail Header */
+
+.reconciliation-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 16px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #397b89;
+  font-size: 13px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.remittance-heading {
+  margin-bottom: 18px;
+}
+
+/* Main Two Column Layout */
+
+.remittance-detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: stretch;
+  gap: 13px;
+  margin-bottom: 14px;
+}
+
+.remittance-panel {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid #dce4e6;
+  border-radius: 11px;
+  background: #fff;
+}
+
+.remittance-panel h2 {
+  margin-bottom: 14px;
+  color: #202c31;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.remittance-panel h3 {
+  margin: 15px 0 10px;
+  color: #26373d;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* Funds Received */
+
+.funds-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.funds-info {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 8px 12px;
+  color: #68777e;
+  font-size: 12px;
+}
+
+.funds-info strong {
+  color: #273a41;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.funds-info .funds-note {
+  grid-column: 1 / -1;
+  margin-top: -5px;
+  color: #718087;
+  font-size: 11px;
+}
+
+.remittance-lines-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.remittance-lines-table th,
+.remittance-lines-table td {
+  padding: 10px 7px;
+  border-bottom: 1px solid #e3e8e9;
+  font-size: 12px;
+}
+
+.remittance-lines-table th {
+  background: #f7f9f9;
+  color: #68777e;
+  font-weight: 600;
+}
+
+.remittance-lines-table td {
+  color: #35464c;
+}
+
+.remittance-lines-table td:last-child,
+.remittance-lines-table th:last-child {
+  text-align: right;
+}
+
+.import-committed-btn {
+  align-self: flex-end;
+  min-height: 38px;
+  margin-top: auto;
+  padding: 9px 14px;
+  border: none;
+  border-radius: 7px;
+  background: #17272d;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.import-committed-btn:hover {
+  background: #30454d;
+}
+
+.remittance-success {
+  align-self: flex-end;
+  margin-top: 8px;
+  color: #25875b;
+  font-size: 11px;
+}
+
+/* Suggested Matches */
+
+.matches-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.matches-description {
+  margin-top: -5px;
+  margin-bottom: 12px;
+  color: #718087;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.suggested-match {
+  padding: 10px 0;
+  border-top: 1px solid #e1e6e8;
+}
+
+.suggested-match > p:first-child {
+  color: #26373d;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.suggested-match > p:first-child a {
+  color: #397b89;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.suggested-match small {
+  display: block;
+  margin-top: 5px;
+  color: #718087;
+  font-size: 11px;
+}
+
+.suggested-match .proposed-amount {
+  margin-top: 4px;
+  color: #35464c;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.allocate-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 7px;
+}
+
+.allocate-controls input {
+  width: 98px;
+  min-height: 35px;
+  padding: 7px 9px;
+  border: 1px solid #dce4e6;
+  border-radius: 6px;
+  outline: none;
+  color: #273a41;
+  font-size: 12px;
+}
+
+.allocate-controls input:focus {
+  border-color: #397b89;
+}
+
+.allocate-controls button {
+  min-height: 35px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 7px;
+  background: #18728c;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.allocate-controls button:hover {
+  background: #105168;
+}
+
+.allocate-controls button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.allocation-reason {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: auto;
+  padding-top: 10px;
+}
+
+.allocation-reason label {
+  color: #718087;
+  font-size: 11px;
+}
+
+.allocation-reason input {
+  width: 100%;
+  min-height: 36px;
+  padding: 8px 10px;
+  border: 1px solid #dce4e6;
+  border-radius: 6px;
+  outline: none;
+  font-size: 12px;
+}
+
+/* Allocation History */
+
+.allocation-history-panel {
+  margin-bottom: 0;
+}
+
+.allocation-history-panel > p {
+  margin-top: -5px;
+  margin-bottom: 14px;
+  color: #718087;
+  font-size: 11px;
+}
+
+.allocation-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.allocation-history-table {
+  width: 100%;
+  min-width: 800px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.allocation-history-table th,
+.allocation-history-table td {
+  padding: 10px 8px;
+  border-bottom: 1px solid #e3e8e9;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.allocation-history-table th {
+  background: #f7f9f9;
+  color: #68777e;
+  font-weight: 600;
+}
+
+.allocation-history-table td {
+  color: #35464c;
+}
+
+/* Responsive */
+
+@media (max-width: 950px) {
+  .remittance-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .funds-panel {
+    min-height: 350px;
+  }
+}
+
+@media (max-width: 600px) {
+  .reconciliation-page {
+    padding: 12px 0 22px;
+  }
+
+  .remittance-heading h1 {
+    font-size: 21px;
+  }
+
+  .remittance-panel,
+  .remittance-list-panel {
+    padding: 13px;
+  }
+
+  .remittance-list-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .remittance-search {
+    width: 100%;
+  }
+
+  .funds-info {
+    gap: 9px;
+  }
+
+  .allocate-controls input {
+    width: 90px;
+  }
+
+  .allocation-history-table {
+    min-width: 800px;
+  }
+}

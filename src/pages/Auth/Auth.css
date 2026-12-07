@@ -1,0 +1,424 @@
+
+/* =====================================
+   GLOBAL AUTH STYLES
+===================================== */
+
+.auth-page {
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+  background: #f1f6f6;
+  color: #182b32;
+  font-family: "DM Sans", sans-serif;
+}
+
+/* =====================================
+   LOGIN PAGE LAYOUT
+===================================== */
+
+.auth-page:not(.auth-signup-page) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(360px, 520px) minmax(0, 1fr);
+  align-items: center;
+  gap: 40px;
+  padding: 40px 7%;
+}
+
+/* =====================================
+   BRAND SECTION
+===================================== */
+
+.auth-brand {
+  grid-column: 1;
+  justify-self: center;
+  width: 100%;
+  max-width: 420px;
+}
+
+.auth-logo {
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e0f0f0;
+  color: #105168;
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+
+.auth-brand h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #182b32;
+}
+
+.auth-brand p {
+  font-size: 15px;
+  color: #718087;
+  line-height: 1.6;
+}
+
+/* =====================================
+   AUTH CARD
+===================================== */
+
+.auth-card {
+  grid-column: 2;
+  width: 100%;
+  min-width: 0;
+  padding: 38px;
+  background: #ffffff;
+  border: 1px solid #e5eeee;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px rgba(24, 43, 50, 0.07);
+}
+
+.auth-card-heading {
+  margin-bottom: 28px;
+}
+
+.auth-card-heading h1 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #182b32;
+}
+
+.auth-card-heading p {
+  font-size: 15px;
+  color: #718087;
+  line-height: 1.5;
+}
+
+/* =====================================
+   FORM
+===================================== */
+
+.auth-card form,
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.auth-form-group {
+  width: 100%;
+}
+
+.auth-form-group label,
+.auth-form > div > label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #263b43;
+  margin-bottom: 9px;
+}
+
+/* =====================================
+   INPUT FIELDS
+===================================== */
+
+.auth-input-wrapper {
+  width: 100%;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0 14px;
+  border: 1px solid #d9e3e5;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #718087;
+  transition: all 0.2s ease;
+}
+
+.auth-input-wrapper:focus-within {
+  border-color: #16869a;
+  box-shadow: 0 0 0 3px rgba(22, 134, 154, 0.1);
+}
+
+.auth-input-wrapper input {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #182b32;
+  font-size: 14px;
+}
+
+.auth-input-wrapper input::placeholder {
+  color: #a0adb1;
+}
+
+/* Signup input fields */
+
+.auth-form > div > input {
+  width: 100%;
+  height: 48px;
+  display: block;
+  padding: 0 14px;
+  border: 1px solid #d9e3e5;
+  border-radius: 8px;
+  outline: none;
+  background: #ffffff;
+  color: #182b32;
+  font-size: 14px;
+}
+
+.auth-form > div > input:focus {
+  border-color: #16869a;
+  box-shadow: 0 0 0 3px rgba(22, 134, 154, 0.1);
+}
+
+/* =====================================
+   PASSWORD TOGGLE
+===================================== */
+
+.password-toggle {
+  border: none;
+  background: transparent;
+  color: #718087;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.password-toggle:hover {
+  color: #105168;
+}
+
+/* =====================================
+   LOGIN OPTIONS
+===================================== */
+
+.auth-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.auth-options label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #596b72;
+  cursor: pointer;
+}
+
+.auth-options input {
+  accent-color: #105168;
+}
+
+.auth-options a {
+  color: #105168;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-options a:hover {
+  text-decoration: underline;
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.auth-submit-btn,
+.auth-submit {
+  width: 100%;
+  min-height: 48px;
+  border: none;
+  border-radius: 8px;
+  background: #105168;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.auth-submit-btn:hover,
+.auth-submit:hover {
+  background: #0b4053;
+}
+
+/* =====================================
+   LOGIN / SIGNUP SWITCH
+===================================== */
+
+.auth-switch {
+  margin-top: 25px;
+  text-align: center;
+  color: #718087;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.auth-switch button {
+  border: none;
+  background: transparent;
+  color: #105168;
+  font-weight: 700;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.auth-switch button:hover {
+  text-decoration: underline;
+}
+
+/* =====================================
+   ERROR
+===================================== */
+
+.auth-error {
+  color: #d64545;
+  font-size: 13px;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.auth-footer {
+  position: absolute;
+  right: 7%;
+  bottom: 28px;
+  color: #718087;
+  font-size: 13px;
+}
+
+/* =====================================
+   SIGNUP PAGE LAYOUT
+===================================== */
+
+.auth-signup-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100%;
+  padding: 40px 20px;
+}
+
+.auth-signup-page .auth-card {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 38px;
+}
+
+.auth-signup-page .auth-card-heading {
+  margin-bottom: 24px;
+}
+
+.auth-signup-page .auth-card-heading h1 {
+  font-size: 30px;
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+.auth-signup-page .auth-form {
+  width: 100%;
+  gap: 18px;
+}
+
+.auth-signup-page .auth-form > div {
+  width: 100%;
+}
+
+.auth-signup-page .auth-switch {
+  margin-top: 22px;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+  .auth-page:not(.auth-signup-page) {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 28px;
+    padding: 40px 20px 80px;
+  }
+
+  .auth-page:not(.auth-signup-page) .auth-brand {
+    grid-column: 1;
+    text-align: center;
+  }
+
+  .auth-page:not(.auth-signup-page) .auth-logo {
+    margin: 0 auto 15px;
+  }
+
+  .auth-page:not(.auth-signup-page) .auth-brand h2 {
+    font-size: 24px;
+  }
+
+  .auth-page:not(.auth-signup-page) .auth-card {
+    grid-column: 1;
+    max-width: 520px;
+  }
+
+  .auth-footer {
+    right: 0;
+    left: 0;
+    bottom: 20px;
+    text-align: center;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+  .auth-page:not(.auth-signup-page) {
+    padding: 25px 16px 75px;
+  }
+
+  .auth-page:not(.auth-signup-page) .auth-card {
+    padding: 26px 20px;
+  }
+
+  .auth-signup-page {
+    justify-content: flex-start;
+    padding: 24px 16px;
+  }
+
+  .auth-signup-page .auth-card {
+    max-width: 100%;
+    padding: 26px 20px;
+  }
+
+  .auth-card-heading h1,
+  .auth-signup-page .auth-card-heading h1 {
+    font-size: 25px;
+  }
+
+  .auth-options {
+    font-size: 12px;
+  }
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 360px) {
+  .auth-signup-page .auth-card {
+    padding: 22px 16px;
+  }
+
+  .auth-options {
+    flex-wrap: wrap;
+  }
+}
